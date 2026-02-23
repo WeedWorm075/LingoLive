@@ -1,0 +1,7 @@
+{
+  "name": "LingoLive AI",
+  "description": "A real-time language learning application featuring a native-audio AI conversational partner for immersive practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
